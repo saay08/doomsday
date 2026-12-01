@@ -1,0 +1,12 @@
+{
+  "name": "Doomsday",
+  "short_name": "Doomsday",
+  "description": "Entraînement à la méthode Doomsday",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A0820",
+  "theme_color": "#0A0820",
+  "icons": [{ "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }]
+}
